@@ -80,3 +80,5 @@ beauty-crm/
 - ⏳ Phase 2：回訪提醒 + 訊息推播 + 顧問後台
 - ⏳ Phase 3：美麗日誌 + 效果追蹤圖表
 - ⏳ Phase 4：AI 療程推薦 + 膚況分析
+
+<!-- Last validated: 2026-09-06 by OpenClaw Overnight Dev -->
